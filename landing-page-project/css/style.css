@@ -187,7 +187,8 @@ body {
     padding: 40px 20px;
   }
 
-  .hero-image img, .about-image img{
+  .hero-image img,
+  .about-image img {
     width: 180px;
   }
 
@@ -197,7 +198,7 @@ body {
     padding: 40px 20px;
   }
 
-  .service{
+  .service {
     padding: 40px 20px;
   }
 
